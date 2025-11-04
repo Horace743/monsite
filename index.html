@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Mon Site</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- En-tête -->
+    <header>
+        <iframe src="entete.html" title="Entête" scrolling="no"></iframe>
+        <!-- Bouton hamburger (visible uniquement sur mobile) -->
+        <button class="hamburger" id="hamburger">
+            ☰
+        </button>
+    </header>
+
+    <!-- Corps principal -->
+    <main>
+        <div class="menu" id="menu">
+            <iframe src="menu.html" title="Menu"></iframe>
+        </div>
+        <div class="contenu">
+            <iframe src="accueil.html" name="fenetreC" title="Contenu principal"></iframe>
+        </div>
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <iframe src="footer.html" title="Pied de page" scrolling="no"></iframe>
+    </footer>
+</body>
+</html>

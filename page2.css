@@ -1,0 +1,78 @@
+/* --- Style général --- */
+body {
+    background: linear-gradient(to bottom right, #d9f0ff, #f0f9ff);
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #222;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* --- En-tête --- */
+header {
+    background: linear-gradient(135deg, #0078d7, #00b7ff);
+    color: white;
+    text-align: center;
+    padding: 30px 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2em;
+    letter-spacing: 2px;
+}
+
+/* --- Contenu principal --- */
+main {
+    width: 80%;
+    max-width: 900px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+/* --- Titres de section --- */
+h2, h3, h4 {
+    color: #0078d7;
+    border-left: 5px solid #00b7ff;
+    padding-left: 10px;
+}
+
+/* --- Paragraphes --- */
+p {
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+/* --- Citation (blockquote) --- */
+blockquote {
+    background-color: #f0f8ff;
+    border-left: 6px solid #0078d7;
+    padding: 15px 25px;
+    font-style: italic;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+blockquote:hover {
+    transform: scale(1.02);
+}
+
+/* --- Emphase sur les textes importants --- */
+strong, em, q {
+    color: #0078d7;
+}
+
+/* --- Animation légère au survol des sections --- */
+section {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}

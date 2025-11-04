@@ -1,0 +1,137 @@
+/* Style général */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f4f7fb;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Conteneur principal */
+.cv-container {
+    display: flex;
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Colonne gauche */
+.left-side {
+    background: #e8f1fa;
+    width: 35%;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+/* Photo */
+.photo-container {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 25px auto;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #0078d7, #00aaff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.photo-container img {
+    width: 95%;
+    height: 95%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Titres des sections */
+.left-side h2, .right-side h2 {
+    color: #0078d7;
+    font-size: 1.1em;
+    margin-bottom: 10px;
+    border-left: 5px solid #0078d7;
+    padding-left: 10px;
+}
+
+/* Texte général */
+.left-side p {
+    font-size: 0.95em;
+    line-height: 1.5;
+}
+
+/* Section de compétences et langues */
+.langues, .competences {
+    margin-top: 25px;
+}
+
+/* Barres de progression */
+.bar {
+    background: #dbe7f5;
+    border-radius: 20px;
+    height: 8px;
+    width: 100%;
+    margin: 6px 0 12px 0;
+}
+
+.progress {
+    background: #0078d7;
+    height: 8px;
+    border-radius: 20px;
+}
+
+/* Liste des compétences */
+.competences ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.competences li {
+    margin-bottom: 8px;
+}
+
+/* Colonne droite */
+.right-side {
+    width: 65%;
+    padding: 40px 50px;
+}
+
+/* En-tête */
+header h1 {
+    font-size: 2em;
+    margin: 0;
+    color: #003366;
+}
+
+header h3 {
+    color: #0078d7;
+    font-weight: 500;
+    margin-top: 5px;
+    margin-bottom: 30px;
+}
+
+/* Blocs arrondis pour les sections */
+section {
+    margin-bottom: 30px;
+}
+
+.bloc {
+    background: #f4f9ff;
+    padding: 15px 20px;
+    border-radius: 15px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+/* Expériences pro */
+.experience .langage {
+    margin-bottom: 15px;
+}
+
+.experience p {
+    margin: 0 0 5px 0;
+    font-weight: 600;
+    color: #004080;
+}

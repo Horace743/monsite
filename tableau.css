@@ -1,0 +1,66 @@
+body {
+    background-color: #f5f5f5;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+table {
+    border-collapse: collapse;
+    margin: 20px auto;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    width: 300px;
+    background: white;
+}
+
+caption {
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+    vertical-align: middle;
+    width: 100px;
+    height: 50px;
+}
+
+/* --- Styles spécifiques --- */
+
+.rgl {
+    background-color: red;
+    color: white;
+    font-weight: bold;
+}
+
+.rms {
+    background-color: green;
+    color: white;
+}
+
+.rm {
+    transform: rotate(-90deg);
+    writing-mode: vertical-rl;
+    height: 100px;
+    width: 20px;
+    white-space: nowrap;
+}
+
+.rl {
+    transform: rotate(-45deg);
+    
+    width: 60px;
+    height: 20px;
+    line-height: 30px;
+    text-align: center;
+    color: black;
+}
+
+/* --- Effet au survol --- */
+td:hover {
+    background-color: #ddd;
+    transition: 0.3s;
+}

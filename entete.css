@@ -1,0 +1,65 @@
+/* Couleur principale de la page */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background-color: #e6f1fa; /* bleu très clair pour la page */
+}
+
+/* En-tête */
+header {
+    background-color: rgb(10, 143, 238);
+    color: white;
+    padding: 10px 0;
+}
+
+/* Conteneur de l'en-tête */
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    flex-wrap: nowrap; /* reste sur une seule ligne */
+}
+
+/* Texte au centre */
+.header-container h1 {
+    flex: 1;
+    text-align: center;
+    font-size: 28px;
+    margin: 0;
+    white-space: nowrap; /* empêche le texte de sauter à la ligne */
+}
+
+/* Images du header */
+.header-container img {
+    height: 100px; /* taille fixe de base */
+    width: auto;
+    transition: all 0.3s ease;
+    border-radius: 10px;
+    flex-shrink: 1; /* permet à l’image de rétrécir si la fenêtre est trop petite */
+    max-width: 20vw; /* limite max pour petits écrans */
+}
+
+/* Effet flottant (hover) sur les images */
+.header-container img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px white;
+}
+
+/* ----------- VERSION MOBILE ----------- */
+@media (max-width: 768px) {
+    .header-container {
+        padding: 0 15px;
+        gap: 10px;
+    }
+
+    .header-container img {
+        height: auto;
+        max-height: 70px; /* les images se réduisent mais restent visibles */
+        max-width: 25vw; /* limite de largeur proportionnelle à l’écran */
+    }
+
+    .header-container h1 {
+        font-size: 20px;
+    }
+}

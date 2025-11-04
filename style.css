@@ -1,0 +1,137 @@
+/* Réinitialisation */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Structure générale */
+body {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    font-family: "Poppins", sans-serif;
+}
+
+/* En-tête */
+header {
+    position: relative;
+    height: 20%;
+}
+header iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Bouton hamburger */
+.hamburger {
+    display: none;
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: rgba(0,0,0,0.6);
+    color: white;
+    border: none;
+    font-size: 26px;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+/* Zone principale */
+main {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+}
+
+/* Menu */
+.menu {
+    width: 30%;
+    background-color: #f2f2f2;
+    transition: transform 0.3s ease;
+}
+.menu iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Contenu principal */
+.contenu {
+    width: 70%;
+}
+.contenu iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Pied de page */
+footer {
+    height: 10%;
+    background-color: #1e1e1e;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+footer iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* ----------- VERSION MOBILE (écrans < 768px) ----------- */
+@media (max-width: 768px) {
+    header {
+        height: 15%;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    main {
+        flex-direction: column;
+    }
+
+    .menu {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 70%;
+        height: 100%;
+        background-color: #f2f2f2;
+        transform: translateX(-100%);
+        z-index: 9;
+        box-shadow: 2px 0 10px rgba(0,0,0,0.4);
+    }
+
+    .menu.active {
+        transform: translateX(0);
+    }
+
+    .contenu {
+        width: 100%;
+        height: 85%;
+    }
+
+    footer {
+        height: auto;
+        padding: 10px;
+        font-size: 0.9rem;
+    }
+}
+
+/* ----------- VERSION TABLETTE (entre 768px et 1024px) ----------- */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .menu {
+        width: 35%;
+    }
+    .contenu {
+        width: 65%;
+    }
+}

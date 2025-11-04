@@ -1,0 +1,113 @@
+/* ---------- Style global ---------- */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background-color: #e0f2ff;
+    color: #333;
+}
+
+/* ---------- En-tête ---------- */
+header {
+    background-color: rgb(10, 143, 238);
+    color: white;
+    padding: 10px 0 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+}
+
+.header-container img {
+    height: 100px;
+    width: auto;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 10px;
+}
+
+.header-container img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px white;
+}
+
+/* Texte dans l’en-tête */
+.header-text {
+    text-align: center;
+}
+
+.header-text h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.header-text h2 {
+    margin: 5px 0 0;
+    font-size: 20px;
+    font-weight: 400;
+    color: #f1f1f1;
+}
+
+/* ---------- Photo principale ---------- */
+.photo-profil {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.photo-profil img {
+    width: 370px;
+    height: 370px;
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.photo-profil img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(10, 143, 238, 0.6);
+}
+
+/* ---------- Sections ---------- */
+.bloc {
+    background-color: white;
+    width: 80%;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.bloc:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(10, 143, 238, 0.2);
+}
+
+.bloc h2 {
+    color: rgb(10, 143, 238);
+    margin-bottom: 15px;
+}
+
+.bloc img {
+    display: block;
+    margin: 10px auto;
+    border-radius: 10px;
+    width: 120px;
+    height: 120px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Images flottantes dans les sections */
+.bloc img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 15px rgba(10, 143, 238, 0.6);
+}
+
+/* Petites images (comme le drapeau) */
+.mini-img {
+    width: 40px;
+    height: 30px;
+    vertical-align: middle;
+}

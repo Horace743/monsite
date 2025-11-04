@@ -1,0 +1,102 @@
+/* Couleur de fond générale */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #e0f2ff; /* Bleu clair */
+    font-family: "Poppins", sans-serif;
+}
+
+/* Liste du menu */
+.menu {
+    list-style: none;
+    padding: 40px 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    transition: max-height 0.4s ease-in-out;
+}
+
+/* Style des liens */
+.menu li a {
+    display: block;
+    text-decoration: none;
+    color: white;
+    background-color: rgb(10, 143, 238);
+    padding: 15px 40px;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Effet au survol */
+.menu li a:hover {
+    background-color: rgb(6, 120, 200);
+    transform: translateY(-3px);
+}
+
+/* Effet clic */
+.menu li a:active {
+    transform: scale(0.97);
+}
+
+/* ----------- VERSION MOBILE ----------- */
+@media (max-width: 768px) {
+    .hamburger {
+        display: block;
+        font-size: 28px;
+        color: white;
+        background-color: rgb(10, 143, 238);
+        padding: 10px 15px;
+        border-radius: 6px;
+        cursor: pointer;
+        position: fixed;
+        top: 10px;
+        left: 10px;
+        z-index: 1000;
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+        user-select: none;
+        transition: all 0.3s ease;
+    }
+
+    .hamburger.active {
+        background-color: rgb(6, 120, 200);
+        transform: rotate(90deg);
+    }
+
+    /* Menu caché par défaut sur mobile */
+    .menu {
+        max-height: 0;
+        overflow: hidden;
+        background-color: #e0f2ff;
+        padding: 0;
+    }
+
+    /* Menu ouvert */
+    .menu.open {
+        max-height: 600px; /* Suffisant pour tout le menu */
+        padding: 30px 0;
+    }
+
+    .menu li {
+        opacity: 0;
+        transform: translateY(-10px);
+        transition: all 0.3s ease;
+    }
+
+    .menu.open li {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Cacher le hamburger sur grand écran */
+@media (min-width: 769px) {
+    .hamburger {
+        display: none;
+    }
+}

@@ -1,0 +1,91 @@
+/* === Reset et style global === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(120deg, #1d72b4, #0b6ecb);
+    color: #f0f0f0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* === En-tête === */
+header {
+    text-align: center;
+    padding: 40px 20px;
+}
+header h1 {
+    font-size: 2.5em;
+    color: #00aaff;
+    margin-bottom: 10px;
+}
+header p {
+    font-size: 1.1em;
+    line-height: 1.6;
+    max-width: 700px;
+}
+
+/* === Galerie d'images === */
+.images-section {
+    width: 100%;
+    max-width: 1000px;
+    margin: 50px auto;
+    text-align: center;
+}
+.images-section h2 {
+    margin-bottom: 30px;
+    color: #00ccff;
+    font-size: 1.8em;
+}
+
+/* === Slider défilant === */
+.slider {
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+    background: transparent;
+}
+
+.slide-track {
+    display: flex;
+    animation: scroll 25s linear infinite;
+    width: calc(250px * 9);
+}
+
+.slide {
+    width: 250px;
+    margin: 0 15px;
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.slide img {
+    width: 110%;
+    height: 200px;
+    border-radius: 20px;
+    border: 6px solid #00aaff;
+    box-shadow: 0 10px 20px rgba(0, 170, 255, 0.3);
+    transform: perspective(600px) rotateY(5deg);
+    transition: all 0.6s ease;
+}
+
+/* === Effet de survol 3D === */
+.slide img:hover {
+    transform: scale(1.08) perspective(600px) rotateY(-5deg);
+    box-shadow: 0 20px 40px rgba(0, 170, 255, 0.6);
+}
+
+/* === Animation du défilement === */
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(calc(-250px * 3));
+    }
+}

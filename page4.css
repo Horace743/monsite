@@ -1,0 +1,94 @@
+body {
+    font-family: "Poppins", sans-serif;
+    background: #f4f7fb;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.container {
+    width: 80%;
+    margin: 30px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #0078d7;
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: #0056a6;
+    border-left: 5px solid #0078d7;
+    padding-left: 10px;
+    margin-top: 30px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+ul, ol, dl {
+    margin-left: 30px;
+}
+
+dt {
+    font-weight: bold;
+    color: #0078d7;
+}
+
+dd {
+    margin-bottom: 10px;
+    margin-left: 20px;
+}
+
+ul.retrait {
+    margin-left: 40px;
+}
+
+ul.pas_de_retrait {
+    margin-left: 0;
+    list-style-position: inside;
+}
+
+ul.cercle {
+    list-style-type: circle;
+}
+
+ul.carre {
+    list-style-type: square;
+}
+
+ul.rien {
+    list-style-type: none;
+}
+
+ol.commence_a_zero {
+    list-style-type: decimal-leading-zero;
+}
+
+ol.lettres_minuscules {
+    list-style-type: lower-alpha;
+}
+
+ol.chiffres_romains {
+    list-style-type: upper-roman;
+}
+
+ol.lettres_grecques {
+    list-style-type: lower-greek;
+}
+
+li {
+    padding: 4px 0;
+    transition: 0.2s;
+}
+
+li:hover {
+    color: #0078d7;
+    transform: translateX(5px);
+}
